@@ -3,6 +3,13 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "bin": {
+    "rsc-analyze": "./src/cli/index.ts"
+  },
+  "scripts": {
+    "analyze": "bun src/cli/index.ts",
+    "build": "bun build src/cli/index.ts --compile --outfile rsc-analyze"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
